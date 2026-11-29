@@ -34,15 +34,17 @@
                 "offerHeals": "Will offer to heal your Pokémon once defeated",
                 "casteliaDancers": "After defeating ${pokemon.trainer.class.dancer} ${pokemon.trainer.bw.mickey} they will appear around ${pokemon.location.gen5.castelia_city}",
                 "route5Rival": "After defeating Preschoolers ${pokemon.trainer.bw.sarah} and ${pokemon.trainer.bw.billy} this fight will be marked as defeated",
-                "springSummerAutumn": "Only fightable during Spring, Summer or Autumn",
-                "winter": "Only fightable during Winter"
+                "springSummerAutumn": "Only fightable during Spring, Summer and Autumn",
+                "winter": "Only fightable during Winter",
+                "fridayNights": "Only fightable on Friday Nights"
             },
             "repeatable": "Repeatable Fight",
             "optionalFight": "Optional Fight",
             "vsSeeker": "Vs. Seeker rematch",
             "nightFight": "Only fights at night",
             "morningFight": "Only fights in the morning",
-            "rotationBattle": "Rotation Battle"
+            "rotationBattle": "Rotation Battle",
+            "tripleBattle": "Triple Battle"
         },
         "pokemon": {
             "trainer": {
@@ -168,7 +170,8 @@
                     "baker": "Baker",
                     "musician": "Musician",
                     "motorcyclist": "Motorcyclist",
-                    "pilot": "Pilot"
+                    "pilot": "Pilot",
+                    "hooligans": "Hooligans"
                 },
                 "gsc": {
                     "joey": "Joey",
@@ -2268,7 +2271,52 @@
                     "chandra": "Chandra",
                     "thomas": "Thomas",
                     "jesse": "Jesse",
-                    "jamie": "Jamie"
+                    "jamie": "Jamie",
+                    "lewis": "Lewis",
+                    "melita": "Melita",
+                    "annie": "Annie",
+                    "bruce": "Bruce",
+                    "lumi": "Lumi",
+                    "damon": "Damon",
+                    "chloris": "Chloris",
+                    "harry": "Harry",
+                    "mariah": "Mariah",
+                    "morgann": "Morgann",
+                    "jeremy": "Jeremy",
+                    "phillip": "Phillip",
+                    "reese": "Reese",
+                    "jimCas": "Jim & Cas",
+                    "zeke": "Zeke",
+                    "chance": "Chance",
+                    "flo": "Flo",
+                    "manuel": "Manuel",
+                    "bert": "Bert",
+                    "isabel": "Isabel",
+                    "eileen": "Eileen",
+                    "lou": "Lou",
+                    "webster": "Webster",
+                    "olwen": "Olwen",
+                    "jose": "Jose",
+                    "clara": "Clara",
+                    "hugo": "Hugo",
+                    "tom": "Tom",
+                    "dara": "Dara",
+                    "kim": "Kim",
+                    "amy": "Amy",
+                    "johan": "Johan",
+                    "karla": "Karla",
+                    "corey": "Corey",
+                    "bret": "Bret",
+                    "cheyenne": "Cheyenne",
+                    "chester": "Chester",
+                    "shanta": "Shanta",
+                    "dwayne": "Dwayne",
+                    "tiffany": "Tiffany",
+                    "tyrone": "Tyrone",
+                    "cathy": "Cathy",
+                    "logan": "Logan",
+                    "david": "David",
+                    "martell": "Martell"
                 },
                 "bianca": "Bianca",
                 "cheren": "Cheren",
@@ -2281,7 +2329,9 @@
                 "elesa": "Elesa",
                 "clay": "Clay",
                 "skyla": "Skyla",
-                "brycen": "Brycen"
+                "brycen": "Brycen",
+                "drayden": "Drayden",
+                "iris": "Iris"
             }
         }
     }
