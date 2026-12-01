@@ -36,7 +36,8 @@
                 "route5Rival": "After defeating Preschoolers ${pokemon.trainer.bw.sarah} and ${pokemon.trainer.bw.billy} this fight will be marked as defeated",
                 "springSummerAutumn": "Only fightable during Spring, Summer and Autumn",
                 "winter": "Only fightable during Winter",
-                "fridayNights": "Only fightable on Friday Nights"
+                "fridayNights": "Only fightable on Friday Nights",
+                "leaveElite4Room": "Once you leave the ${pokemon.trainer.class.eliteFour} room they will be marked as defeated"
             },
             "repeatable": "Repeatable Fight",
             "optionalFight": "Optional Fight",
@@ -171,7 +172,8 @@
                     "musician": "Musician",
                     "motorcyclist": "Motorcyclist",
                     "pilot": "Pilot",
-                    "hooligans": "Hooligans"
+                    "hooligans": "Hooligans",
+                    "teamPlasma": "Team Plasma"
                 },
                 "gsc": {
                     "joey": "Joey",
@@ -2331,7 +2333,13 @@
                 "skyla": "Skyla",
                 "brycen": "Brycen",
                 "drayden": "Drayden",
-                "iris": "Iris"
+                "iris": "Iris",
+                "shauntal": "Shauntal",
+                "grimsley": "Grimsley",
+                "caitlin": "Caitlin",
+                "marshal": "Marshal",
+                "ghetsis": "Ghetsis",
+                "alder": "Alder"
             }
         }
     }

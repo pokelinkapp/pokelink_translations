@@ -136,7 +136,8 @@
                     "relic_castle_b4f": "${pokemon.location.gen5.relic_castle} B4F",
                     "shopping_mall_nine": "${pokemon.location.gen5.shopping_mall} Nine",
                     "battle_house": "Battle House",
-                    "opelucid_city_gym": "${pokemon.location.gen5.opelucid_city} Gym"
+                    "opelucid_city_gym": "${pokemon.location.gen5.opelucid_city} Gym",
+                    "victory_road": "Victory Road"
                 }
             }
         }
