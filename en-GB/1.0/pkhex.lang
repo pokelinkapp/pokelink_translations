@@ -137,7 +137,10 @@
                     "shopping_mall_nine": "${pokemon.location.gen5.shopping_mall} Nine",
                     "battle_house": "Battle House",
                     "opelucid_city_gym": "${pokemon.location.gen5.opelucid_city} Gym",
-                    "victory_road": "Victory Road"
+                    "victory_road": "Victory Road",
+                    "challengers_cave_1f": "${pokemon.location.gen5.challengers_cave} 1F",
+                    "challengers_cave_b1f": "${pokemon.location.gen5.challengers_cave} B1F",
+                    "challengers_cave_b2f": "${pokemon.location.gen5.challengers_cave} B2F"
                 }
             }
         }
