@@ -42,7 +42,8 @@
                 "alderCelestialTower": "After meeting ${pokemon.trainer.alder} at the top of ${pokemon.location.gen5.celestial_tower} you will be able to challenge this trainer",
                 "cynthia": "${pokemon.trainer.cynthia}'s first encounter can happen any season. After the first fight ${pokemon.trainer.cynthia} will only appear in Spring and Summer",
                 "theRiches": "${Notes.onceADay}. Will appear the next day after defeating the previous Riches member",
-                "theRichesFinal": "Will appear the next day after defeating the previous Riches member. Upon defeat. The Riches challenge will end"
+                "theRichesFinal": "Will appear the next day after defeating the previous Riches member. Upon defeat. The Riches challenge will end",
+                "autumn": "Only fightable during Autumn"
             },
             "repeatable": "Repeatable Fight",
             "optionalFight": "Optional Fight",
@@ -2423,7 +2424,25 @@
                 "marshal": "Marshal",
                 "ghetsis": "Ghetsis",
                 "alder": "Alder",
-                "morimoto": "Morimoto"
+                "morimoto": "Morimoto",
+                "b2w2": {
+                    "terrell": "Terrell",
+                    "isabel": "Isabel",
+                    "petey": "Petey",
+                    "molly": "Molly",
+                    "orville": "Orville",
+                    "kenney": "Kenney",
+                    "seymour": "Seymour",
+                    "cassie": "Cassie",
+                    "pedro": "Pedro",
+                    "serena": "Serena",
+                    "jerome": "Jerome",
+                    "albert": "Albert",
+                    "lin": "Lin",
+                    "liaLily": "Lia & Lily",
+                    "kimya": "Kimya"
+                },
+                "hugh": "Hugh"
             }
         }
     }

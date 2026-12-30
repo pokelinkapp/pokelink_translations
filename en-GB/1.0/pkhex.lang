@@ -140,7 +140,8 @@
                     "victory_road": "Victory Road",
                     "challengers_cave_1f": "${pokemon.location.gen5.challengers_cave} 1F",
                     "challengers_cave_b1f": "${pokemon.location.gen5.challengers_cave} B1F",
-                    "challengers_cave_b2f": "${pokemon.location.gen5.challengers_cave} B2F"
+                    "challengers_cave_b2f": "${pokemon.location.gen5.challengers_cave} B2F",
+                    "aspertia_city_gym": "${pokemon.location.gen5.aspertia_city} Gym"
                 }
             }
         }
