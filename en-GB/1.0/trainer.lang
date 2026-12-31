@@ -43,7 +43,10 @@
                 "cynthia": "${pokemon.trainer.cynthia}'s first encounter can happen any season. After the first fight ${pokemon.trainer.cynthia} will only appear in Spring and Summer",
                 "theRiches": "${Notes.onceADay}. Will appear the next day after defeating the previous Riches member",
                 "theRichesFinal": "Will appear the next day after defeating the previous Riches member. Upon defeat. The Riches challenge will end",
-                "autumn": "Only fightable during Autumn"
+                "autumn": "Only fightable during Autumn",
+                "virbankWorkers": "Talk to the guy next to the tree at the entrance of ${pokemon.location.gen5.virbank_complex} to enable this fight",
+                "autumnWinter": "Only fightable during Autumn or Winter",
+                "anySeasonRequiresSurf": "Fightable in any season. Requires ${pokemon.move.surf} during Spring and Summer"
             },
             "repeatable": "Repeatable Fight",
             "optionalFight": "Optional Fight",
@@ -2440,9 +2443,35 @@
                     "albert": "Albert",
                     "lin": "Lin",
                     "liaLily": "Lia & Lily",
-                    "kimya": "Kimya"
+                    "kimya": "Kimya",
+                    "masahiro": "Masahiro",
+                    "mitchell": "Mitchell",
+                    "waylon": "Waylon",
+                    "nathan": "Nathan",
+                    "isaac": "Isaac",
+                    "daya": "Daya",
+                    "nicky": "Nicky",
+                    "billyJo": "Billy Jo",
+                    "clemens": "Clemens",
+                    "warren": "Warren",
+                    "britney": "Britney",
+                    "gilligan": "Gilligan",
+                    "neil": "Neil",
+                    "felix": "Felix",
+                    "zack": "Zack",
+                    "clarke": "Clarke",
+                    "scott": "Scott",
+                    "brady": "Brady",
+                    "caroline": "Caroline",
+                    "clarence": "Clarence",
+                    "jack": "Jack",
+                    "heath": "Heath",
+                    "gary": "Gary",
+                    "anders": "Anders"
                 },
-                "hugh": "Hugh"
+                "hugh": "Hugh",
+                "roxie": "Roxie",
+                "nishino": "Nishino"
             }
         }
     }

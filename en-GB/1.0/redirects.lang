@@ -11,7 +11,8 @@
                 "faint_attack": "${pokemon.move.feint_attack}",
                 "vice_grip": "${pokemon.move.vise_grip}",
                 "smelling_salt": "${pokemon.move.smelling_salts}",
-                "hi_jump_kick": "${pokemon.move.high_jump_kick}"
+                "hi_jump_kick": "${pokemon.move.high_jump_kick}",
+                "doubleslap": "${pokemon.move.double_slap}"
             }
         },
         "Pokelink": {
