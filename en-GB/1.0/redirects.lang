@@ -12,7 +12,9 @@
                 "vice_grip": "${pokemon.move.vise_grip}",
                 "smelling_salt": "${pokemon.move.smelling_salts}",
                 "hi_jump_kick": "${pokemon.move.high_jump_kick}",
-                "doubleslap": "${pokemon.move.double_slap}"
+                "doubleslap": "${pokemon.move.double_slap}",
+                "sonicboom": "${pokemon.move.sonic_boom}",
+                "thundershock": "${pokemon.move.thunder_shock}"
             }
         },
         "Pokelink": {
